@@ -1,6 +1,7 @@
 const formulario = document.getElementById("form-registro-evento");
 const estadoGeneral = document.getElementById("estado-general");
 const resumenJson = document.getElementById("resumen-json");
+const API_URL = formulario ? formulario.dataset.apiUrl : "";
 
 const EVENTOS_PERMITIDOS = [
     "Expo de Autos",
@@ -100,19 +101,8 @@ function mostrarResultado(datos, errores) {
         return;
     }
 
-    estadoGeneral.textContent = "Datos válidos. Resumen JSON listo para Web U4.2.";
-    resumenJson.textContent = JSON.stringify(
-        {
-            nombre: datos.nombre,
-            email: datos.email,
-            edad: datos.edad,
-            genero: datos.genero || null,
-            evento: datos.evento,
-            ubicacion: datos.ubicacion
-        },
-        null,
-        2
-    );
+    estadoGeneral.textContent = "Datos válidos. Enviando registro...";
+    resumenJson.textContent = "";
 }
 
 function limpiarErrorAlEscribir(evento) {
@@ -122,11 +112,63 @@ function limpiarErrorAlEscribir(evento) {
     }
 }
 
-function manejarEnvio(evento) {
+async function manejarEnvio(evento) {
     evento.preventDefault();
     const datos = leerDatos(formulario);
     const errores = validarDatos(datos);
     mostrarResultado(datos, errores);
+
+    if (Object.keys(errores).length > 0) return;
+
+    if (!API_URL) {
+        estadoGeneral.textContent = "No se configuró la dirección del servidor.";
+        return;
+    }
+
+    let respuesta;
+    try {
+        respuesta = await fetch(API_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                ...datos,
+                genero: datos.genero || null
+            })
+        });
+    } catch (error) {
+        estadoGeneral.textContent = "No se pudo conectar con el servidor. Comprueba que esté iniciado en http://127.0.0.1:3000.";
+        return;
+    }
+
+    let resultado;
+    try {
+        resultado = await respuesta.json();
+    } catch (error) {
+        estadoGeneral.textContent = `El servidor devolvió una respuesta inválida (HTTP ${respuesta.status}).`;
+        return;
+    }
+
+    if (respuesta.status === 400) {
+        const erroresServidor = resultado.errores || {};
+        for (const campo of Object.keys(camposError)) {
+            establecerEstadoCampo(campo, erroresServidor[campo] || "");
+        }
+        estadoGeneral.textContent = resultado.mensaje || "El servidor rechazó los datos enviados.";
+        return;
+    }
+
+    if (respuesta.status === 409) {
+        estadoGeneral.textContent = resultado.mensaje || "Ya existe un registro para este correo y evento.";
+        return;
+    }
+
+    if (!respuesta.ok) {
+        estadoGeneral.textContent = `El servidor no pudo guardar el registro (HTTP ${respuesta.status}).`;
+        return;
+    }
+
+    estadoGeneral.textContent = resultado.mensaje || "Registro creado correctamente.";
+    resumenJson.textContent = JSON.stringify(resultado.registro || datos, null, 2);
 }
 
 if (formulario && !formulario.dataset.listenerRegistrado) {
