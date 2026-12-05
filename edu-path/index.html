@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende habilidades digitales con cursos prácticos, rutas de aprendizaje y acompañamiento de Edu Path.">
+    <title>Edu Path | Aprende y avanza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" id="inicio">
+        <div class="container header__inner">
+            <a class="brand" href="#inicio" aria-label="Edu Path, inicio">
+                <i class="bx bxs-graduation" aria-hidden="true"></i>
+                <span>Edu Path</span>
+            </a>
+
+            <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Mostrar menú">
+            <label class="menu-button" for="menu-toggle" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="site-nav" aria-label="Navegación principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#cursos">Cursos</a>
+                <a href="#planes">Planes</a>
+                <a class="button button--small" href="#contacto">Comienza ahora</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="hero">
+            <div class="container hero__content">
+                <p class="eyebrow">Tu siguiente paso empieza aquí</p>
+                <h1>Aprende hoy.<br><span>Avanza siempre.</span></h1>
+                <p class="hero__description">
+                    Desarrolla habilidades digitales con rutas claras, proyectos reales y el apoyo que necesitas para alcanzar tus metas.
+                </p>
+                <div class="hero__actions">
+                    <a class="button" href="#cursos">Explorar cursos <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                    <a class="text-link" href="#beneficios">Conoce Edu Path</a>
+                </div>
+                <div class="hero__note">
+                    <i class="bx bxs-check-circle" aria-hidden="true"></i>
+                    Aprende a tu ritmo, desde cualquier lugar
+                </div>
+            </div>
+        </section>
+
+        <section class="stats container" aria-label="Edu Path en cifras">
+            <div class="stat">
+                <i class="bx bx-slideshow" aria-hidden="true"></i>
+                <p><strong>100+</strong><span>cursos online</span></p>
+            </div>
+            <div class="stat">
+                <i class="bx bx-user-voice" aria-hidden="true"></i>
+                <p><strong>10+</strong><span>instructores expertos</span></p>
+            </div>
+            <div class="stat">
+                <i class="bx bx-group" aria-hidden="true"></i>
+                <p><strong>100 mil+</strong><span>estudiantes</span></p>
+            </div>
+            <div class="stat">
+                <i class="bx bx-certification" aria-hidden="true"></i>
+                <p><strong>10 mil+</strong><span>certificados emitidos</span></p>
+            </div>
+        </section>
+
+        <section class="section benefits" id="beneficios">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Una forma mejor de aprender</p>
+                    <h2>Impulsa <span>tu educación</span></h2>
+                    <p>Todo lo que necesitas para transformar tus objetivos en habilidades concretas.</p>
+                </div>
+                <div class="benefit-grid">
+                    <article class="benefit-card">
+                        <div class="benefit-card__icon"><i class="bx bx-map-alt" aria-hidden="true"></i></div>
+                        <h3>Rutas de aprendizaje</h3>
+                        <p>Avanza paso a paso con contenido organizado desde los fundamentos hasta un nivel avanzado.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <div class="benefit-card__icon"><i class="bx bx-code-alt" aria-hidden="true"></i></div>
+                        <h3>Proyectos prácticos</h3>
+                        <p>Practica con proyectos reales que fortalecen tus conocimientos y tu portafolio profesional.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <div class="benefit-card__icon"><i class="bx bx-award" aria-hidden="true"></i></div>
+                        <h3>Certificación</h3>
+                        <p>Demuestra lo que sabes con certificados que reconocen tus avances y habilidades.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section courses" id="cursos">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Aprende algo nuevo</p>
+                    <h2>Cursos <span>populares</span></h2>
+                    <p>Elige una habilidad, aprende con proyectos guiados y empieza a crear.</p>
+                </div>
+                <div class="course-grid">
+                    <article class="course-card">
+                        <img src="images/course-01.jpg" alt="Curso de desarrollo web" loading="lazy">
+                        <div class="course-card__body">
+                            <span class="course-card__category">Desarrollo web</span>
+                            <h3>Desarrollo Web con HTML y CSS</h3>
+                            <p>Crea sitios modernos, adaptables y profesionales desde cero.</p>
+                            <div class="course-card__footer"><span>Principiante</span><strong>$40 USD</strong></div>
+                        </div>
+                    </article>
+                    <article class="course-card">
+                        <img src="images/course-02.jpg" alt="Curso de JavaScript moderno" loading="lazy">
+                        <div class="course-card__body">
+                            <span class="course-card__category">Programación</span>
+                            <h3>JavaScript de cero a experto</h3>
+                            <p>Aprende lógica, DOM, asincronía y consumo de APIs.</p>
+                            <div class="course-card__footer"><span>Intermedio</span><strong><del>$40</del> $10 USD</strong></div>
+                        </div>
+                    </article>
+                    <article class="course-card">
+                        <img src="images/course-03.jpg" alt="Curso de diseño UI y UX" loading="lazy">
+                        <div class="course-card__body">
+                            <span class="course-card__category">Diseño</span>
+                            <h3>Diseño UI/UX con Figma</h3>
+                            <p>Diseña interfaces intuitivas y prototipos centrados en las personas.</p>
+                            <div class="course-card__footer"><span>Principiante</span><strong>$40 USD</strong></div>
+                        </div>
+                    </article>
+                    <article class="course-card">
+                        <img src="images/course-04.jpg" alt="Curso de Python para ciencia de datos" loading="lazy">
+                        <div class="course-card__body">
+                            <span class="course-card__category">Datos</span>
+                            <h3>Python para Ciencia de Datos</h3>
+                            <p>Analiza información, crea visualizaciones y automatiza tareas.</p>
+                            <div class="course-card__footer"><span>Intermedio</span><strong><del>$40</del> $10 USD</strong></div>
+                        </div>
+                    </article>
+                    <article class="course-card">
+                        <img src="images/course-05.jpg" alt="Curso de React y TypeScript" loading="lazy">
+                        <div class="course-card__body">
+                            <span class="course-card__category">Desarrollo web</span>
+                            <h3>React y TypeScript</h3>
+                            <p>Construye aplicaciones escalables con componentes reutilizables.</p>
+                            <div class="course-card__footer"><span>Avanzado</span><strong>$40 USD</strong></div>
+                        </div>
+                    </article>
+                    <article class="course-card">
+                        <img src="images/course-06.jpg" alt="Curso de SQL y PostgreSQL" loading="lazy">
+                        <div class="course-card__body">
+                            <span class="course-card__category">Datos</span>
+                            <h3>SQL y PostgreSQL</h3>
+                            <p>Diseña bases de datos y escribe consultas eficientes.</p>
+                            <div class="course-card__footer"><span>Intermedio</span><strong>$40 USD</strong></div>
+                        </div>
+                    </article>
+                    <article class="course-card">
+                        <img src="images/course-07.jpg" alt="Curso de tecnología y habilidades digitales" loading="lazy">
+                        <div class="course-card__body">
+                            <span class="course-card__category">Tecnología</span>
+                            <h3>Herramientas digitales para el trabajo</h3>
+                            <p>Domina herramientas esenciales para colaborar y trabajar en línea.</p>
+                            <div class="course-card__footer"><span>Principiante</span><strong>$40 USD</strong></div>
+                        </div>
+                    </article>
+                    <article class="course-card">
+                        <img src="images/course-08.jpg" alt="Curso de habilidades digitales" loading="lazy">
+                        <div class="course-card__body">
+                            <span class="course-card__category">Habilidades digitales</span>
+                            <h3>Productividad y trabajo digital</h3>
+                            <p>Organiza tus proyectos y mejora tu flujo de trabajo digital.</p>
+                            <div class="course-card__footer"><span>Principiante</span><strong>$40 USD</strong></div>
+                        </div>
+                    </article>
+                </div>
+                <div class="section-action"><a class="button button--outline" href="#planes">Ver opciones de acceso</a></div>
+            </div>
+        </section>
+
+        <section class="section plans" id="planes">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Invierte en ti</p>
+                    <h2>Elige tu <span>plan</span></h2>
+                    <p>Encuentra el acceso que mejor se adapta a tus metas y a tu ritmo.</p>
+                </div>
+                <div class="plan-grid">
+                    <article class="plan-card">
+                        <div class="plan-card__header">
+                            <h3>Free</h3><p class="plan-price">Gratis</p>
+                            <p>Para empezar a aprender</p>
+                        </div>
+                        <ul>
+                            <li><i class="bx bx-check" aria-hidden="true"></i>Acceso a cursos gratuitos</li>
+                            <li class="is-unavailable"><i class="bx bx-x" aria-hidden="true"></i>Certificados digitales</li>
+                            <li class="is-unavailable"><i class="bx bx-x" aria-hidden="true"></i>Proyectos guiados</li>
+                            <li class="is-unavailable"><i class="bx bx-x" aria-hidden="true"></i>Soporte de instructores</li>
+                        </ul>
+                        <a class="button button--outline" href="#contacto">Comenzar gratis</a>
+                    </article>
+                    <article class="plan-card plan-card--featured">
+                        <span class="plan-card__badge">Mejor valor</span>
+                        <div class="plan-card__header">
+                            <h3>Expert</h3><p class="plan-price">$270 <small>USD / año</small></p>
+                            <p>Todo para avanzar más rápido</p>
+                        </div>
+                        <ul>
+                            <li><i class="bx bx-check" aria-hidden="true"></i>Acceso ilimitado a todos los cursos</li>
+                            <li><i class="bx bx-check" aria-hidden="true"></i>Certificados digitales</li>
+                            <li><i class="bx bx-check" aria-hidden="true"></i>Proyectos prácticos guiados</li>
+                            <li><i class="bx bx-check" aria-hidden="true"></i>Soporte con instructores</li>
+                        </ul>
+                        <a class="button" href="#contacto">Elegir Expert</a>
+                    </article>
+                    <article class="plan-card">
+                        <div class="plan-card__header">
+                            <h3>Basic</h3><p class="plan-price">$40 <small>USD / mes</small></p>
+                            <p>Para aprender cada mes</p>
+                        </div>
+                        <ul>
+                            <li><i class="bx bx-check" aria-hidden="true"></i>Cursos gratuitos y seleccionados</li>
+                            <li><i class="bx bx-check" aria-hidden="true"></i>Certificados digitales</li>
+                            <li class="is-unavailable"><i class="bx bx-x" aria-hidden="true"></i>Proyectos guiados</li>
+                            <li class="is-unavailable"><i class="bx bx-x" aria-hidden="true"></i>Soporte de instructores</li>
+                        </ul>
+                        <a class="button button--outline" href="#contacto">Elegir Basic</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="testimonios">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Historias de nuestra comunidad</p>
+                    <h2>Aprender cambia <span>el camino</span></h2>
+                    <p>Estudiantes que ya están construyendo su próximo paso profesional.</p>
+                </div>
+                <div class="testimonial-grid">
+                    <article class="testimonial-card">
+                        <div class="testimonial-card__person">
+                            <img src="images/photo-profile.jpg" alt="" loading="lazy">
+                            <div><h3>Juan Carlos</h3><span>Desarrollo web</span></div>
+                        </div>
+                        <p>“Edu Path me ayudó a organizar mi aprendizaje, practicar con proyectos reales y dar el salto hacia mi primer empleo en tecnología.”</p>
+                        <div class="rating" aria-label="4.5 de 5 estrellas"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i></div>
+                    </article>
+                    <article class="testimonial-card">
+                        <div class="testimonial-card__person">
+                            <img src="images/photo-profile.jpg" alt="" loading="lazy">
+                            <div><h3>Mariana López</h3><span>Diseño UI/UX</span></div>
+                        </div>
+                        <p>“Las explicaciones son claras y muy bien estructuradas. Cada módulo me ayudó a resolver dudas que antes me frenaban.”</p>
+                        <div class="rating" aria-label="4.5 de 5 estrellas"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i></div>
+                    </article>
+                    <article class="testimonial-card">
+                        <div class="testimonial-card__person">
+                            <img src="images/photo-profile.jpg" alt="" loading="lazy">
+                            <div><h3>Diego Herrera</h3><span>Ciencia de datos</span></div>
+                        </div>
+                        <p>“La combinación de teoría y práctica hace que sea mucho más sencillo aplicar lo aprendido en proyectos propios.”</p>
+                        <div class="rating" aria-label="4.5 de 5 estrellas"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-banner" id="contacto">
+            <div class="container contact-banner__inner">
+                <div><p class="eyebrow">Tu futuro empieza con un paso</p><h2>¿Listo para aprender algo nuevo?</h2></div>
+                <a class="button button--light" href="mailto:contacto@edupath.com">Contáctanos <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand brand--footer" href="#inicio">
+                    <i class="bx bxs-graduation" aria-hidden="true"></i><span>Edu Path</span>
+                </a>
+                <p>Aprende habilidades digitales con rutas prácticas, proyectos reales y acompañamiento continuo.</p>
+                <div class="social-links" aria-label="Redes sociales">
+                    <a href="https://www.facebook.com/" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
+                    <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+                    <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                </div>
+            </div>
+            <nav class="footer-nav" aria-label="Enlaces de aprendizaje">
+                <h2>Aprendizaje</h2>
+                <a href="#cursos">Cursos</a><a href="#beneficios">Rutas de aprendizaje</a><a href="#planes">Planes</a>
+            </nav>
+            <div class="footer-nav">
+                <h2>Contacto</h2>
+                <a href="mailto:contacto@edupath.com">contacto@edupath.com</a>
+                <a href="tel:+525512345678">+52 55 1234 5678</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Edu Path. Todos los derechos reservados.</p>
+            <a href="#inicio">Volver arriba <i class="bx bx-up-arrow-alt" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+</body>
+</html>
